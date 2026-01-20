@@ -1,0 +1,28 @@
+{
+  "name": "project-evaluater",
+  "version": "1.0.0",
+  "description": "Project Evaluator Application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.23",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^7.0.12",
+    "postcss": "^8.5.6",
+    "react-router-dom": "^7.12.0",
+    "tailwindcss": "^3.3.6"
+  }
+}
